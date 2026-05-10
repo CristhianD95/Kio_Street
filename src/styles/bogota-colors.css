@@ -1,0 +1,51 @@
+/**
+ * Colores Institucionales del Distrito de Bogotá
+ *
+ * Paleta oficial para la identidad visual de la ciudad
+ */
+
+:root {
+  /* Rojo Bogotá (Color Principal) */
+  --bogota-red-primary: #A6192E;
+  --bogota-red-dark: #7A1423;
+  --bogota-red-light: #C92A3E;
+  --bogota-red-lighter: #E84855;
+
+  /* Amarillo Dorado (Color Secundario) */
+  --bogota-gold-primary: #FDB813;
+  --bogota-gold-dark: #E09E00;
+  --bogota-gold-light: #FFD54F;
+
+  /* Grises Complementarios */
+  --bogota-gray-dark: #2D2D2D;
+  --bogota-gray-medium: #666666;
+  --bogota-gray-light: #CCCCCC;
+  --bogota-gray-lighter: #F5F5F5;
+
+  /* Estados y Feedback */
+  --bogota-success: #10b981;
+  --bogota-warning: #FDB813;
+  --bogota-error: #DC2626;
+  --bogota-info: #3B82F6;
+}
+
+/* Clases de utilidad para colores de Bogotá */
+.bg-bogota-red { background-color: var(--bogota-red-primary); }
+.bg-bogota-gold { background-color: var(--bogota-gold-primary); }
+.text-bogota-red { color: var(--bogota-red-primary); }
+.text-bogota-gold { color: var(--bogota-gold-primary); }
+.border-bogota-red { border-color: var(--bogota-red-primary); }
+.border-bogota-gold { border-color: var(--bogota-gold-primary); }
+
+/* Gradientes institucionales */
+.gradient-bogota-primary {
+  background: linear-gradient(135deg, var(--bogota-red-primary) 0%, var(--bogota-red-dark) 100%);
+}
+
+.gradient-bogota-secondary {
+  background: linear-gradient(135deg, var(--bogota-gold-primary) 0%, var(--bogota-gold-dark) 100%);
+}
+
+.gradient-bogota-combined {
+  background: linear-gradient(135deg, var(--bogota-red-primary) 0%, var(--bogota-gold-primary) 100%);
+}
